@@ -1,0 +1,75 @@
+# 🧠 NoteMap AI — Smart Revision for NEET/JEE
+
+Convert your study notes into 5 powerful revision tools instantly.
+
+---
+
+## 📁 Files
+
+```
+neetjee/
+├── app.py           ← The entire app (single file)
+├── requirements.txt ← Dependencies
+└── README.md        ← This file
+```
+
+---
+
+## ▶️ Run Locally (Step by Step)
+
+### Step 1 — Make sure Python is installed
+```
+python --version
+```
+Should show Python 3.9 or higher.
+
+### Step 2 — Install dependencies
+```
+pip install -r requirements.txt
+```
+
+### Step 3 — Get free Groq API key
+1. Go to https://console.groq.com
+2. Sign up (free, no credit card)
+3. Click API Keys → Create API Key
+4. Copy the key (starts with gsk_)
+
+### Step 4 — Run the app
+```
+streamlit run app.py
+```
+
+Opens at: http://localhost:8501
+
+---
+
+## 🚀 Deploy Free (share with students)
+
+1. Push folder to GitHub (free)
+2. Go to https://share.streamlit.io
+3. Connect GitHub repo → select app.py → Deploy
+4. Get a public URL in 2 minutes
+
+---
+
+## ✨ What It Generates
+
+| Output | Description |
+|---|---|
+| 🔴 High Weightage Topics | Red/yellow/grey priority chips |
+| 🧠 Mind Map | Interactive Mermaid.js diagram |
+| ❓ MCQ Practice | 8 exam-style Q&A pairs |
+| 🌊 Concept Simplified | Step-by-step beginner explanation |
+| ⚡ 30-sec Revision | 7 ultra-short bullet points |
+
+---
+
+## ❓ Common Errors
+
+| Error | Fix |
+|---|---|
+| ModuleNotFoundError: groq | pip install groq==0.9.0 |
+| proxies error | pip install httpx==0.27.0 |
+| ModuleNotFoundError: PyPDF2 | pip install PyPDF2 |
+| API 400 model error | Model is llama-3.3-70b-versatile — already correct |
+| PDF shows no text | PDF is scanned — paste text manually |
